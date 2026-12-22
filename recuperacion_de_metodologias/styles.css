@@ -1,0 +1,150 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    color: #2c3e50;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.encabezado {
+    background: linear-gradient(135deg, #6a11cb 0%, #2575fc 100%);
+    color: white;
+    text-align: center;
+    padding: 20px 15px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+}
+
+.encabezado h1 {
+    margin: 0;
+    font-size: 26px;
+}
+
+.encabezado p {
+    margin: 6px 0 0;
+    font-size: 15px;
+    opacity: 0.95;
+}
+
+.principal {
+    padding: 25px 15px;
+    flex: 1;
+}
+
+.contenedor {
+    max-width: 600px;
+    margin: 0 auto 22px;
+    background: rgba(255, 255, 255, 0.92);
+    backdrop-filter: blur(6px);
+    padding: 25px;
+    border-radius: 14px;
+    border-top: 5px solid #2575fc;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.2);
+}
+
+h2 {
+    color: #5b2c6f;
+    margin-top: 0;
+}
+
+label {
+    display: block;
+    margin-top: 12px;
+    font-weight: bold;
+    color: #34495e;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 10px 12px;
+    margin-top: 5px;
+    border: 2px solid #d6dbdf;
+    border-radius: 8px;
+    box-sizing: border-box;
+    font-size: 14px;
+    transition: border-color 0.2s;
+}
+
+input:focus, select:focus, textarea:focus {
+    outline: none;
+    border-color: #2575fc;
+}
+
+button {
+    margin-top: 16px;
+    width: 100%;
+    padding: 12px;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.15s, opacity 0.2s;
+}
+
+button:hover {
+    opacity: 0.92;
+    transform: translateY(-1px);
+}
+
+.btn-registrar {
+    background: linear-gradient(135deg, #6a11cb 0%, #2575fc 100%);
+}
+
+.btn-buscar {
+    background: linear-gradient(135deg, #11998e 0%, #38ef7d 100%);
+    color: #0e3d35;
+}
+
+.mensaje-exito {
+    background-color: #d4efdf;
+    color: #1e8449;
+    padding: 12px;
+    border-radius: 8px;
+    margin-top: 15px;
+    display: none;
+    border-left: 5px solid #27ae60;
+}
+
+.mensaje-error {
+    background-color: #fadbd8;
+    color: #943126;
+    padding: 12px;
+    border-radius: 8px;
+    margin-top: 15px;
+    display: none;
+    border-left: 5px solid #e74c3c;
+}
+
+.tarjeta-resultado {
+    background-color: #eef6ff;
+    padding: 15px;
+    border-left: 5px solid #6a11cb;
+    border-radius: 8px;
+    margin-top: 15px;
+    display: none;
+}
+
+.badge {
+    display: inline-block;
+    background: linear-gradient(135deg, #f7971e 0%, #ffd200 100%);
+    color: #4a3000;
+    padding: 4px 10px;
+    border-radius: 12px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.pie {
+    background-color: rgba(20, 20, 40, 0.85);
+    color: white;
+    text-align: center;
+    padding: 12px;
+    font-size: 14px;
+}

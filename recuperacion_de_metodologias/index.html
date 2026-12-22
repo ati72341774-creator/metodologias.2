@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Solicitudes - Gabriel Sandoval Bonarrigo</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body style="background-image: url('29aa0b41-0607-423c-b8cc-684f8eb84a76.webp');">
+
+    <header class="encabezado">
+        <h1>Sistema de Solicitudes Institucionales</h1>
+        <p>Desarrollado por: <strong>Gabriel Sandoval Bonarrigo</strong></p>
+    </header>
+
+    <main class="principal">
+        <div class="contenedor">
+            <h2>📝 Registro de Solicitudes</h2>
+            <form id="formSolicitud">
+                <label for="nombre">Nombre del solicitante *</label>
+                <input type="text" id="nombre" placeholder="Ej: Juan Pérez" required>
+
+                <label for="area">Área o oficina *</label>
+                <input type="text" id="area" placeholder="Ej: Contabilidad / Secretaría" required>
+
+                <label for="tipo">Tipo de solicitud *</label>
+                <select id="tipo" required>
+                    <option value="">-- Seleccione una opción --</option>
+                    <option value="Soporte Técnico">Soporte Técnico</option>
+                    <option value="Mantenimiento">Mantenimiento</option>
+                    <option value="Acceso a Sistemas">Acceso a Sistemas</option>
+                    <option value="Actualización de Datos">Actualización de Datos</option>
+                </select>
+
+                <label for="descripcion">Descripción del problema o solicitud *</label>
+                <textarea id="descripcion" rows="3" placeholder="Explique brevemente lo que necesita..." required></textarea>
+
+                <button type="submit" class="btn-registrar">Registrar Solicitud</button>
+            </form>
+
+            <div id="msgExito" class="mensaje-exito"></div>
+        </div>
+
+        <div class="contenedor">
+            <h2>🔍 Consultar Solicitud</h2>
+            <label for="codigoBuscar">Ingrese su código único de seguimiento:</label>
+            <input type="text" id="codigoBuscar" placeholder="Ej: SOL-2026-001">
+            <button type="button" class="btn-buscar" onclick="buscarSolicitud()">Buscar Solicitud</button>
+
+            <div id="msgError" class="mensaje-error"></div>
+            <div id="resultado" class="tarjeta-resultado"></div>
+        </div>
+    </main>
+
+    <footer class="pie">
+        <p>© 2026 | Proyecto elaborado por <strong>Gabriel Sandoval Bonarrigo</strong></p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
